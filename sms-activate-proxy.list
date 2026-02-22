@@ -1,4 +1,0 @@
-# Sms-Activate 分流规则 (代理)
-DOMAIN-SUFFIX,sms-activate.org,PROXY
-DOMAIN-SUFFIX,sms-activate.ru,PROXY
-DOMAIN-KEYWORD,sms-activate,PROXY
